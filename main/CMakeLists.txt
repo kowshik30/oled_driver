@@ -1,8 +1,10 @@
 idf_component_register(
     SRCS 
         "oled_driver.c"
+        "Src/oled.c"
     INCLUDE_DIRS  
         "."
+        "${CMAKE_CURRENT_LIST_DIR}/Inc"
     PRIV_REQUIRES 
         driver
     )
